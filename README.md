@@ -1,0 +1,1 @@
+# ajudante-poe2-versoes
